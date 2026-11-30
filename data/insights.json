@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-11-23",
+ "generated_at": "2026-11-30",
  "totals": {
-  "companies": 1460,
-  "unverified": 5550,
-  "with_website": 1110,
-  "with_careers_page": 237,
-  "on_github": 496,
-  "github_profiles": 1080
+  "companies": 1462,
+  "unverified": 5561,
+  "with_website": 1112,
+  "with_careers_page": 238,
+  "on_github": 497,
+  "github_profiles": 1081
  },
  "sectors": {
-  "n": 554,
+  "n": 556,
   "items": [
    {
     "label": "Hosting / Cloud / ISP / Telecom",
-    "count": 189
+    "count": 190
    },
    {
     "label": "IT services / Systems integration",
@@ -21,15 +21,15 @@
    },
    {
     "label": "Software house / Agency",
-    "count": 133
+    "count": 134
    },
    {
     "label": "Fintech / Payments",
-    "count": 122
+    "count": 123
    },
    {
     "label": "AI / Data",
-    "count": 58
+    "count": 59
    },
    {
     "label": "Bank / Financial institution (in-house tech)",
@@ -131,11 +131,11 @@
   ]
  },
  "domains": {
-  "n": 1460,
+  "n": 1462,
   "items": [
    {
     "label": ".com",
-    "count": 600
+    "count": 601
    },
    {
     "label": "No website",
@@ -143,7 +143,7 @@
    },
    {
     "label": ".ug",
-    "count": 310
+    "count": 311
    },
    {
     "label": "Other",
@@ -152,21 +152,21 @@
   ]
  },
  "github_languages": {
-  "n": 363,
+  "n": 364,
   "by_company": {
-   "n": 363,
+   "n": 364,
    "items": [
     {
      "label": "HTML",
-     "count": 165
+     "count": 167
     },
     {
      "label": "TypeScript",
-     "count": 155
+     "count": 156
     },
     {
      "label": "JavaScript",
-     "count": 151
+     "count": 154
     },
     {
      "label": "Python",
@@ -178,19 +178,19 @@
     },
     {
      "label": "CSS",
-     "count": 53
+     "count": 54
     },
     {
      "label": "Jupyter Notebook",
-     "count": 51
+     "count": 52
     },
     {
      "label": "Java",
-     "count": 43
+     "count": 42
     },
     {
      "label": "Dart",
-     "count": 39
+     "count": 40
     },
     {
      "label": "Go",
@@ -198,7 +198,7 @@
     },
     {
      "label": "Shell",
-     "count": 23
+     "count": 21
     },
     {
      "label": "Vue",
@@ -207,7 +207,7 @@
    ]
   },
   "by_usage": {
-   "n": 363,
+   "n": 364,
    "items": [
     {
      "label": "TypeScript",
@@ -215,15 +215,15 @@
     },
     {
      "label": "HTML",
-     "count": 224
+     "count": 229
     },
     {
      "label": "JavaScript",
-     "count": 204
+     "count": 205
     },
     {
      "label": "Python",
-     "count": 183
+     "count": 186
     },
     {
      "label": "PHP",
@@ -231,51 +231,51 @@
     },
     {
      "label": "Jupyter Notebook",
-     "count": 66
+     "count": 67
     },
     {
      "label": "CSS",
-     "count": 59
+     "count": 60
     },
     {
      "label": "Java",
-     "count": 49
+     "count": 48
     },
     {
      "label": "Dart",
-     "count": 42
+     "count": 43
     },
     {
      "label": "Go",
      "count": 29
     },
     {
-     "label": "Shell",
-     "count": 25
-    },
-    {
      "label": "Vue",
      "count": 23
+    },
+    {
+     "label": "Shell",
+     "count": 22
     }
    ]
   }
  },
  "web": {
-  "n": 655,
+  "n": 651,
   "platform": {
-   "n": 655,
+   "n": 651,
    "items": [
     {
      "label": "Custom-built / other",
-     "count": 366
+     "count": 359
     },
     {
      "label": "WordPress",
-     "count": 241
+     "count": 242
     },
     {
      "label": "Drupal",
-     "count": 12
+     "count": 13
     },
     {
      "label": "Wix",
@@ -295,12 +295,12 @@
     },
     {
      "label": "Shopify",
-     "count": 4
+     "count": 5
     }
    ]
   },
   "frameworks": {
-   "n": 655,
+   "n": 651,
    "items": [
     {
      "label": "Next.js",
@@ -349,7 +349,7 @@
    ]
   },
   "delivery": {
-   "n": 655,
+   "n": 651,
    "items": [
     {
      "label": "Cloudflare",
@@ -357,15 +357,15 @@
     },
     {
      "label": "Apache",
-     "count": 148
+     "count": 146
     },
     {
      "label": "nginx",
-     "count": 111
+     "count": 113
     },
     {
      "label": "LiteSpeed",
-     "count": 102
+     "count": 99
     },
     {
      "label": "Vercel",
@@ -386,15 +386,15 @@
    ]
   },
   "analytics": {
-   "n": 655,
+   "n": 651,
    "items": [
     {
      "label": "Google Analytics",
-     "count": 198
+     "count": 200
     },
     {
      "label": "Google Tag Manager",
-     "count": 73
+     "count": 70
     },
     {
      "label": "Tawk.to",
@@ -402,7 +402,7 @@
     },
     {
      "label": "Meta Pixel",
-     "count": 24
+     "count": 25
     },
     {
      "label": "Hotjar",
@@ -412,15 +412,15 @@
   }
  },
  "email": {
-  "n": 707,
+  "n": 709,
   "items": [
    {
     "label": "Own or hosting-provider mail",
-    "count": 367
+    "count": 369
    },
    {
     "label": "Google Workspace",
-    "count": 128
+    "count": 129
    },
    {
     "label": "Microsoft 365",
@@ -432,7 +432,7 @@
    },
    {
     "label": "Hostinger",
-    "count": 30
+    "count": 29
    },
    {
     "label": "Titan",
@@ -457,30 +457,30 @@
   ]
  },
  "hosting": {
-  "n": 625,
+  "n": 639,
   "where": {
-   "n": 625,
+   "n": 639,
    "items": [
     {
      "label": "Abroad",
-     "count": 493
+     "count": 495
     },
     {
      "label": "Behind Cloudflare",
-     "count": 118
+     "count": 132
     },
     {
      "label": "In Uganda",
-     "count": 14
+     "count": 12
     }
    ]
   },
   "hosts": {
-   "n": 625,
+   "n": 639,
    "items": [
     {
      "label": "Cloudflare",
-     "count": 118
+     "count": 132
     },
     {
      "label": "Amazon (AWS)",
@@ -488,102 +488,102 @@
     },
     {
      "label": "Hostinger",
-     "count": 36
+     "count": 35
     },
     {
      "label": "Namecheap",
-     "count": 23
+     "count": 32
+    },
+    {
+     "label": "Contabo",
+     "count": 25
     },
     {
      "label": "Oracle Cloud",
      "count": 22
     },
     {
-     "label": "Contabo",
+     "label": "Google Cloud",
      "count": 21
     },
     {
-     "label": "Google Cloud",
+     "label": "Hetzner",
      "count": 19
     },
     {
-     "label": "Fastly",
-     "count": 14
-    },
-    {
-     "label": "Hetzner",
-     "count": 13
-    },
-    {
-     "label": "WHG Hosting Services Ltd",
-     "count": 13
-    },
-    {
-     "label": "AS23470",
-     "count": 13
+     "label": "DigitalOcean",
+     "count": 15
     },
     {
      "label": "FranTech Solutions",
-     "count": 12
+     "count": 14
+    },
+    {
+     "label": "Fastly",
+     "count": 13
+    },
+    {
+     "label": "Liquid",
+     "count": 10
     }
    ]
   },
   "countries_abroad": {
-   "n": 492,
+   "n": 495,
    "items": [
     {
      "label": "US",
-     "count": 319
+     "count": 331
     },
     {
      "label": "DE",
-     "count": 53
+     "count": 60
     },
     {
      "label": "GB",
-     "count": 40
-    },
-    {
-     "label": "LT",
-     "count": 18
+     "count": 28
     },
     {
      "label": "AE",
-     "count": 11
+     "count": 16
+    },
+    {
+     "label": "LT",
+     "count": 14
     },
     {
      "label": "IL",
-     "count": 10
+     "count": 7
     },
     {
      "label": "NL",
-     "count": 5
-    },
-    {
-     "label": "AU",
-     "count": 4
-    },
-    {
-     "label": "FR",
-     "count": 4
+     "count": 6
     },
     {
      "label": "ZA",
      "count": 4
     },
     {
-     "label": "CA",
-     "count": 4
+     "label": "AU",
+     "count": 3
     },
     {
-     "label": "SG",
+     "label": "FR",
+     "count": 3
+    },
+    {
+     "label": "BG",
+     "count": 3
+    },
+    {
+     "label": "CA",
      "count": 3
     }
    ]
   }
  },
  "careers_tech": {
-  "n": 53,
+  "n": 51,
   "items": [
    {
     "label": "Machine learning",
@@ -618,12 +618,12 @@
     "count": 7
    },
    {
-    "label": "Swift",
+    "label": "Google Cloud",
     "count": 7
    },
    {
-    "label": "Google Cloud",
-    "count": 7
+    "label": "Swift",
+    "count": 6
    },
    {
     "label": "MySQL",
