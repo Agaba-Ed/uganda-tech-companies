@@ -53,6 +53,7 @@ abbarci.ug
 abbasadvocates.co.ug
 abccapitalbank.co.ug
 abi.co.ug
+abifinance.co.ug
 ablestate.africa
 abs-trak.com
 absa.co.ug
@@ -61,6 +62,7 @@ absconsulting.co.ug
 abubaker.co.ug
 aca.co.ug
 acaciasafari.co.ug
+acakilodge.co.ug
 acat.co.ug
 access.co.ug
 accessit.co.ug
@@ -76,6 +78,7 @@ acholichild.or.ug
 acia.ug
 acibademinternational.com
 acl.co.ug
+acmeconcrete.co.ug
 acolytetechnologies.co
 acres.or.ug
 activetech.co.ug
@@ -88,6 +91,7 @@ admissions.ug
 adrift.ug
 adroitltd.com
 advance.co.ug
+aegisadvocates.co.ug
 aerisagro.com
 aestheticdevelopers.ug
 afaas-africa.org
@@ -147,6 +151,7 @@ airportviewhotel.co.ug
 airqo.africa
 airserv.co.ug
 airtel.co.ug
+airtel.ug
 airtelfootball.ug
 airtelmoney.ug
 aistudio.ug
@@ -258,6 +263,7 @@ authorpad.ug
 autistan.ug
 auto-xpress.co.ug
 auto.or.ug
+auto24.ug
 autofore.co
 autofrank.bawembye.com
 autohaven.co.ug
@@ -391,6 +397,7 @@ boiuganda.co.ug
 boldenergy.co.ug
 boldprint.co.ug
 boldventures.global
+bolsterconstruction.co.ug
 boma.co.ug
 bongobongo.ug
 boo.ug
@@ -406,6 +413,7 @@ bossip.ug
 bou.or.ug
 bougainviller.co.ug
 boulevardsuites.co.ug
+bpn.ug
 brakaland.ug
 brandads.co.ug
 brandcare.org
@@ -426,6 +434,7 @@ bubuonlinenews.ug
 bucadef.org.ug
 buffalo.ug
 buffalolodge.ug
+bufhs-research.ug
 buganda.or.ug
 bugandalandboard.or.ug
 bugemauniv.ac.ug
@@ -493,6 +502,7 @@ cari.co.ug
 carjunction.co.ug
 cars.co.ug
 cars45.ug
+cartieradmixture.co.ug
 casamanagementsolutions.com
 casamiltuhotel.co.ug
 casements.co.ug
@@ -505,6 +515,7 @@ casinoonline.ug
 castlethinktank.ug
 catholicdioceseoffortportal.co.ug
 catholicsistershealthcare.ug
+cau.ug
 cbr.ug
 cbs.co.ug
 cbsfm.ug
@@ -517,9 +528,11 @@ cdfu.or.ug
 cdfuug.co.ug
 cdrn.or.ug
 cece.or.ug
+cece:2096.or.ug
 cecofa.ug
 cecore.or.ug
 ceford.or.ug
+celebpatrol.ug
 cellinus.com
 cemcod.org.ug
 centenarybank.co.ug
@@ -542,6 +555,7 @@ championbet.ug
 changan.co.ug
 chapchap.co
 chariot.ug
+chau.org.ug
 cheetahnet.co.ug
 cheki.co.ug
 cheltentours.co.ug
@@ -553,6 +567,7 @@ chlorideexide.co.ug
 chocolate.ug
 chogm2007.ug
 choicefm.co.ug
+chopbet.ug
 chopwin.ug
 chrisalphatech.com
 christianbulletin.co.ug
@@ -626,6 +641,7 @@ cornerstone.co.ug
 cornerstone.or.ug
 cornerstonepropertysolutions.ug
 coronationdevelopers.co.ug
+corpshore.ug
 cosfuganda.ug
 cosmctechnologies.com
 cost.or.ug
@@ -633,6 +649,7 @@ coteug.com
 cotiafrica.com
 coufamilytv.co.ug
 coursefinder.ug
+cowi.ug
 cpf.or.ug
 cphatow.ug
 cranecloud.io
@@ -658,6 +675,7 @@ csn.ug
 ctdrug.org
 ctpr.org.ug
 cubemovers.co.ug
+cucuafoundation.or.ug
 culipa.com
 curelyai.com
 cuul.or.ug
@@ -684,6 +702,7 @@ dailystar.co.ug
 daj.co.ug
 dasf.org.ug
 dashproperties.ug
+data.ug
 datacities.ug
 dataidea.org
 datanet.ug
@@ -708,6 +727,7 @@ democraticfront:2096.ug
 demoscapital.ug
 deniva.or.ug
 denriafricastores.ug
+dentist.ug
 destiny.co.ug
 detale.co.ug
 devanalyst.org
@@ -759,6 +779,7 @@ doubleq.co.ug
 dpf.or.ug
 drarterspaces.com
 dreadlazer.ug
+dreamclean.co.ug
 dreamscom.tech
 drewb.ug
 drop.estate
@@ -867,6 +888,7 @@ engage.ug
 engineeringsystems.co.ug
 engorumutebi.co.ug
 engsol.co.ug
+enhas.co.ug
 enkya.org
 ennyimba.ug
 eno.ug
@@ -949,6 +971,7 @@ fb.com
 fdc.ug
 fdf.co.ug
 fdms.rf.gd
+fdncuganda.or.ug
 feasts.co.ug
 feedlance.ug
 fenixintl.com
@@ -978,6 +1001,7 @@ flatcodes.com
 fleedtech.com
 flexibet.ug
 flexiblefunctions.com
+flexihealthcare.co.ug
 fli.co.ug
 flipconsultants.co.ug
 flipflop.ug
@@ -1020,6 +1044,7 @@ freudenschrei.ug
 friendsconsult.co.ug
 front.ug
 frontmanug.com
+fscore.ug
 fsduganda.or.ug
 fsproperties.ug
 ftralliance.org
@@ -1061,6 +1086,7 @@ gccservices.co.ug
 gdexperts.com
 geedo.ug
 geepas.ug
+generationsolutions.ug
 genesiscampsite.ug
 geoafrica.com
 geogecko.com
@@ -1144,6 +1170,7 @@ gsb.ug
 gsolved.com
 gtacademy.co.ug
 gtbank.co.ug
+gts.ug
 gtuganda.co.ug
 gu.ac.ug
 guardianhealth.ug
@@ -1197,6 +1224,7 @@ hisense.ug
 hivecolab.org
 hivepms.ug
 hmn.ug
+hnh.ug
 hofokam.co.ug
 hoimapost.co.ug
 hoimaresorthotel.co.ug
@@ -1390,6 +1418,7 @@ jpss.ug
 jspcomputered.com
 jubileesacco.co.ug
 julybrands.co.ug
+jumia.co.ug
 jumia.ug
 junction.co.ug
 justcleanit.co.ug
@@ -1482,6 +1511,7 @@ kilimall.co.ug
 kilimall.ug
 kilimotrust.org
 kilursservices.co.ug
+kinyarasugar.co.ug
 kirekagrammarschool.ug
 kirkonulkomaanapu.fi
 kiruhurafm.co.ug
@@ -1492,6 +1522,7 @@ kisiizihospital.org.ug
 kisobokaafrica.org
 kisubihospital.co.ug
 kitarafc.co.ug
+kitevents.ug
 kitovumobile.ug
 kituochakatiba.co.ug
 kiu.ac.tz
@@ -1560,12 +1591,14 @@ lakewoodestates.co.ug
 lamerresidency.com.ug
 lamudi.co.ug
 lancet.co.ug
+landlod.co.ug
 landmarkviewhotel.co.ug
 landnet.ug
 langonewschannel.com
 lap.co.ug
 laravelstack.com
 larkacademicworks.ug
+lasa.ug
 latenmedia.ug
 latitude1suites.co.ug
 latterglory.ug
@@ -1575,8 +1608,10 @@ lawfirmsinuganda.ug
 lawyer.co.ug
 lbs.co.ug
 lcf.or.ug
+lcu.ug
 leadmanadvocates.co.ug
 lecau.or.ug
+lechaotours.ug
 ledex.ug
 legacyheights.co.ug
 legacyinsurance.co.ug
@@ -1633,9 +1668,11 @@ luckygame.co.ug
 luminalearning.ug
 lurtextextiles.co.ug
 lusuku.ug
+luv.ug
 lvhotel.co.ug
 lwazi.tech
 lwegatech.com
+lycamobile.co.ug
 lycamobile.ug
 lytelink.tech
 m-bima.co.ug
@@ -1662,11 +1699,13 @@ malaikahoney.com
 malariaconsortium.org
 malaysiahonoraryconsulate.co.ug
 malidad.com
+maligroup.co.ug
 mamabukedeafm.co.ug
 mamah.org.ug
 mamyshop.xyz
 mandelaautospares.co.ug
 mandelagroup.co.ug
+mandelastadium.co.ug
 mandm.ug
 maniflexa.com
 mapenzi.ug
@@ -1681,6 +1720,7 @@ margheritanews.ug
 maridadi.co.ug
 maridadiartgallery.ug
 mariestopes.or.ug
+marketgarden.ug
 marketplace.ug
 marketvoice.co.ug
 marriageregistry.ug
@@ -1701,6 +1741,7 @@ maxtips.ug
 mayicard.co
 mayikagroup.dev
 mazima.ug
+maztools.ug
 mbet.ug
 mbu.ug
 mbw.co.ug
@@ -1744,6 +1785,7 @@ metge.ug
 metropol.co.ug
 mets.or.ug
 mezonoir.co.ug
+mfc.ug
 mha.ug
 mhu.ug
 miapose.com
@@ -1767,6 +1809,7 @@ miu.ug
 mk.co.ug
 mkadvocates.co.ug
 mkadvocates.ug
+mkubwasteel.ug
 ml-lang.org
 mmaks.co.ug
 mml.org.ug
@@ -1798,6 +1841,7 @@ mothersgarage.ug
 motoka.ug
 motorsports.ug
 movies.ug
+movingads.co.ug
 movit.co.ug
 mowin.co.ug
 moxtechdevelopers.com
@@ -1806,11 +1850,13 @@ mpampe.com
 mrgadget.co.ug
 msc.co.ug
 msenyu.com
+msgine.net
 msllogistics.com
 mt.co.ug
 mta.co.ug
 mtn.co.ug
 mtnads.co.ug
+mtnfootball.co.ug
 mtngames.co.ug
 mtntv.co.ug
 mtunda.ug
@@ -1859,6 +1905,7 @@ nagrc.go.ug
 nahlapiculture.co.ug
 najjisoft.com
 nakaseromarket.ug
+nakirandaadvocates.co.ug
 namirembediocese.ug
 namirembeparents.co.ug
 napas.co.ug
@@ -1868,6 +1915,9 @@ naro.go.ug
 nasarod.com
 nase.co.ug
 nasserroadmarket.ug
+naswu.org.ug
+naswu:2096.org.ug
+nationalgenebank.ug
 nationalparks.ug
 natoengineering.co.ug
 navantis.co.ug
@@ -1914,6 +1964,8 @@ nextproduction.co.ug
 nextradio.co.ug
 nexuscomputers.ug
 nexusmedia.ug
+nfa.org.ug
+nfb.ug
 ngo.ug
 ngoforum.or.ug
 nhcc.co.ug
@@ -1934,6 +1986,7 @@ nimax.ug
 ninainteriors.co.ug
 nindohost.ug
 ninx.xyz
+nirj.ug
 nissan.co.ug
 nissi.ug
 nix.ug
@@ -1984,9 +2037,12 @@ nwscwaterherald.co.ug
 nwt.ug
 nyakayojosacco.co.ug
 nyomplanet.com
+oaken.ug
 oamarkets.ug
 oasisnursery.co.ug
 oau.ug
+obidding.co.ug
+obm.co.ug
 observer.ug
 oceangamingconsult.ug
 oceans.co.ug
@@ -2010,6 +2066,7 @@ omnitech.co.ug
 omrelli.ug
 omukiguy.com
 omukuumi.co
+omutekyi.ug
 oncopharm.ug
 onebet.ug
 onebrick.org.uk
@@ -2020,6 +2077,7 @@ onion.co.ug
 onlineroulette.ug
 open.ug
 opencorporates.com
+opendata.ug
 opendataug.org
 opikom.com
 opportunitybank.co.ug
@@ -2032,6 +2090,7 @@ orbitopsltd.com
 ordercado.africa
 originofogun.xyz
 origolaw.ug
+orogutours.co.ug
 orumuri.co.ug
 os.genmetors.com
 oscakampala.org
@@ -2040,6 +2099,7 @@ osh.co.ug
 osk.co.ug
 ospitdigitalsolutions.com
 ostrid.imaralli.com
+osu.ug
 othware.co.ug
 oticfoundation.org
 oticgroup.net
@@ -2126,6 +2186,7 @@ pieceof.ug
 pin-up-uganda.com.ug
 pin-up.com.ug
 pinnaclegroup.co.ug
+pioneertoursandtravels.co.ug
 pirs.ug
 pirumart.com
 pitech.co.ug
@@ -2141,6 +2202,7 @@ plo.ug
 plu.ug
 plug.ug
 plus256.com
+plusnews.ug
 plydot.com
 pmadata.org
 pmecs.co.ug
@@ -2150,6 +2212,8 @@ pod.ug
 poker.ug
 pollicy.org
 pooldoctors.ug
+porkbasket.ug
+port4.dev
 portfolio.expcard.tech
 portwest.ug
 poshproperties.co.ug
@@ -2288,6 +2352,7 @@ rfdevelopers.ug
 rhu.or.ug
 ricoorganizacoes.co.ug
 ridarhotel.co.ug
+rideplug.ug
 ridewithnjia.com
 rids.ac.ug
 riley.co.ug
@@ -2387,6 +2452,7 @@ schoolwrite.co.ug
 scintl.co.ug
 screengraphics.co.ug
 scribe.co.ug
+scribehouse.ug
 scvilla.co.ug
 seacom.co.ug
 seactek.com
@@ -2483,6 +2549,7 @@ smlnews.ug
 smsone.co.ug
 smw.co.ug
 snug.ug
+socadido.org.ug
 socialenterprise.ug
 socialmedia.ug
 sociispath.co.ug
@@ -2511,7 +2578,9 @@ sorudeo.org.ug
 sostap.co.ug
 source.co.ug
 souvenirtravel.co.ug
+space.or.ug
 spacemanlive.com
+spades.co.ug
 spagetticode.net
 sparewo.ug
 sparkpl.ug
@@ -2594,6 +2663,7 @@ supaprice.co.ug
 superclean.co.ug
 supermarket.co.ug
 superodds.ug
+superprof.ug
 supreme.ug
 surgipharm.co.ug
 survnet.ug
@@ -2635,6 +2705,7 @@ technet.co.ug
 technobiz.co.ug
 technologydoctor.ug
 technovole.com
+techstore.co.ug
 techtrends.ug
 teckpulseug.com
 teco.co.ug
@@ -2672,6 +2743,7 @@ thefurnitureworkshop.ug
 thegrapevine.co.ug
 thegrowthoffice.com
 theinsider.ug
+theinspector.co.ug
 thekimkalzuniverse.com
 thelawns.co.ug
 thelocal.ug
@@ -2719,6 +2791,7 @@ tippgeber.ug
 tkmedconsult.co.ug
 tkt.ug
 tlg.co.ug
+tmafrica.co.ug
 tmcg.co.ug
 tmhs.co.ug
 tml.co.ug
@@ -2849,6 +2922,7 @@ ugandalacrosse.ug
 ugandalawyers.co.ug
 ugandamartyrsshrine.org.ug
 ugandameat.ug
+ugandamediahub.co.ug
 ugandamuseums.or.ug
 ugandamuseums.ug
 ugandansadopt.ug
@@ -2891,6 +2965,7 @@ uma.ug
 umeme.co.ug
 umf.co.ug
 ummb.co.ug
+umoja.ug
 umojaafrica.ug
 ums.co.ug
 ums.ug
@@ -3016,6 +3091,7 @@ vu.ac.ug
 vubavuba.ug
 vuga.ug
 vw.co.ug
+vybent.net
 vysontech.com
 waape.io
 wabtech.tech
@@ -3030,6 +3106,7 @@ wansa.co.ug
 wanyana.africa
 watch.ug
 watchdog.co.ug
+waterfixengineering.co.ug
 waterforpeople.org
 watotowasoka.ug
 watuafrica.com
@@ -3066,7 +3143,9 @@ whitepages.ug
 whois.co.ug
 wholesales.co.ug
 widespectrum.co.ug
+wildadventures.ug
 wildfrontiers.co.ug
+wildgeese.ug
 wiliotrains.co.ug
 wilsons.co.ug
 wim.ug
@@ -3133,6 +3212,7 @@ zed.co.ug
 zengapay.com
 zenka.co.ug
 zetflake.com
+zigasafaris.co.ug
 ziwaranchers.mukwanotea.com
 zoe.ug
 zonaster.com
